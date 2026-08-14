@@ -107,6 +107,13 @@ form textarea {
     box-sizing: border-box;
 }
 
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form select:focus {
+    border: 2px solid #F1A661;
+    outline: none;
+}
+
 form input[type="checkbox"],
 form input[type="radio"] {
     margin-right: 5px;
