@@ -1,140 +1,175 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pemesanan Pizza</title>
+    <meta name="theme-color" content="#fffaf4">
+    <meta name="description" content="Pesan pizza hangat dengan topping favoritmu dari Pizza Mantap.">
+    <title>Pizza Mantap — Pizza Lezat, Sampai Hangat</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+    <link rel="icon" href="icon.png" type="image/png">
 </head>
-<header>
-        <h1>Pemesanan Pizza</h1>
-        <p><i>Lezat,cepat sampai ke rumah anda 🍕</i></p>
-        <nav>
-            <a href="#menu">Menu</a> |
-            <a href="#order">Order</a> |
-            <a href="#contact">Contact</a>
-        </nav>
-</header>
 <body>
-    <div class="container">
-            <!--Header-->
-    
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Pizza Mantap, beranda">
+            <span class="brand-mark" aria-hidden="true">P</span>
+            <span>pizza<span class="brand-accent">mantap</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Navigasi utama">
+            <a href="#menu">Menu</a>
+            <a href="#order">Pemesanan</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+        <a class="header-cta" href="#order">Pesan sekarang <span aria-hidden="true">↗</span></a>
+    </header>
 
-    <!--promosi-->
-    <section>
-        <h2>Promo hari ini</h2>
-        <img class="promo-image" src="promo.jpg" alt="Promo Pizza" width="300">
-        <p><mark>Diskon 20%</mark>untuk setiap pembelian pizza ukuran besar!</p>
-        <ul>
-            <li>Rotinya empuk</li> 
-            <li>Harganya terjangkau</li> 
-            <li>Kaya akan rempah</li> 
-        </ul>
-    </section>
-
-    <!--section menu-->
-    <section id="menu">
-        <h2>Menu Pizza</h2>
-        <table border="1">
-            <tr></tr>
-                <th>Nama Pizza</th>
-                <th>Ukuran</th>
-                <th>Harga</th>
-            </tr>
-            <tr>
-                <td>Margherita</td>
-                <td>Besar</td>
-                <td>Rp 50.000</td>
-            </tr>
-            <tr>
-                <td>Pepperoni</td>
-                <td>Sedang</td>
-                <td>Rp 60.000</td>
-            </tr>
-            <tr>
-                <td>Vegetarian</td>
-                <td>Sedang</td>
-                <td>Rp 55.000</td>
-            </tr>
-        </table>
-    </section>
-
-    <!--section order-->
-    <section id="order">
-        <h2>Form Pemesanan</h2>
-        <form action="https://formspree.io/f/mkjwjbqw" method="post">
-            <div class="form-group">
-                <label for="name">Nama Pemesan:</label>
-                <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
-            </div>
-
-            <div class="form-group">
-                <label for="email">Masukkan Email:</label>
-                <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
-            </div>
-
-            <div class="form-group">
-                <label for="pizza">Pilih Ukuran Pizza:</label>
-                <select id="pizza" name="pizza" required>
-                    <option value="">--Pilih Ukuran--</option>
-                    <option value="small">Kecil</option>
-                    <option value="medium">Sedang</option>
-                    <option value="large">Besar</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="topping">Pilih Topping:</label>
-                <div class="option-group">
-                    <label class="option-item" style="margin-right: 10px;"><input type="checkbox" id="topping1" name="topping" value="keju"> Keju</label>
-                    <label class="option-item" style="margin-right: 10px;"><input type="checkbox" id="topping2" name="topping" value="jamur"> Jamur</label>
-                    <label class="option-item" style="margin-right: 10px;"><input type="checkbox" id="topping3" name="topping" value="pepperoni"> Pepperoni</label>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow"><span aria-hidden="true">✦</span> Dibuat segar setiap hari</p>
+                <h1 id="hero-title">Satu gigitan,<br><span>langsung jatuh cinta.</span></h1>
+                <p class="hero-description">Adonan lembut, saus racikan sendiri, dan topping melimpah. Pizza favoritmu siap menemani hari.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#menu">Lihat menu <span aria-hidden="true">↓</span></a>
+                    <span class="delivery-note"><span aria-hidden="true">●</span> Hangat sampai depan rumah</span>
                 </div>
+                <div class="hero-rating"><span aria-label="5 dari 5 bintang">★★★★★</span> <strong>Favorit banyak orang</strong></div>
             </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-pizza"><span>🍕</span></div>
+                <span class="hero-spark spark-one">✦</span>
+                <span class="hero-spark spark-two">✳</span>
+                <span class="hero-label">Fresh<br>&amp; tasty!</span>
+            </div>
+        </section>
 
-            <div class="form-group">
-                <label for="saos">Pilih Saos:</label>
-                <div class="option-group">
-                    <label class="option-item" style="margin-right: 10px;"><input type="radio" id="saos1" name="saos" value="saos_tomato" required> Saos Tomato</label>
-                    <label class="option-item" style="margin-right: 10px;"><input type="radio" id="saos2" name="saos" value="saos_barbeque" required> Saos Barbeque</label>
-                    <label class="option-item" style="margin-right: 10px;"><input type="radio" id="saos3" name="saos" value="saos_mustard" required> Saos Mustard</label>
-                    <label class="option-item" style="margin-right: 10px;"><input type="radio" id="saos4" name="saos" value="saos_hot_lava" required> Saos Hot Lava</label>
+        <section class="promo-section" aria-labelledby="promo-title">
+            <div class="promo-art">
+                <img class="promo-image" src="promo-hari-ini.svg" alt="Ilustrasi pizza pepperoni dengan label diskon 20 persen">
+            </div>
+            <div class="promo-copy">
+                <p class="eyebrow">Spesial buat kamu</p>
+                <h2 id="promo-title">Promo hari ini</h2>
+                <p class="promo-offer"><strong>Diskon 20%</strong> untuk setiap pembelian pizza ukuran besar!</p>
+                <ul class="promo-perks">
+                    <li><span aria-hidden="true">✓</span> Rotinya empuk</li>
+                    <li><span aria-hidden="true">✓</span> Harga bersahabat</li>
+                    <li><span aria-hidden="true">✓</span> Kaya akan rempah</li>
+                </ul>
+                <a class="button button-dark" href="#order">Klaim promo <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
+            <div class="section-heading">
+                <p class="eyebrow">Pilih yang kamu suka</p>
+                <h2 id="menu-title">Menu andalan kami</h2>
+                <p>Selalu dibuat hangat dengan bahan pilihan.</p>
+            </div>
+            <div class="menu-grid">
+                <article class="menu-card">
+                    <div class="menu-emoji" aria-hidden="true">🍅</div>
+                    <div class="menu-card-title"><h3>Margherita</h3><span class="menu-tag">Klasik</span></div>
+                    <p>Saus tomat, mozzarella, dan basil aromatik.</p>
+                    <div class="menu-price"><span>Besar</span><strong>Rp 50.000</strong></div>
+                </article>
+                <article class="menu-card menu-card-featured">
+                    <div class="menu-emoji" aria-hidden="true">🍕</div>
+                    <div class="menu-card-title"><h3>Pepperoni</h3><span class="menu-tag">Favorit</span></div>
+                    <p>Keju meleleh dan pepperoni gurih yang melimpah.</p>
+                    <div class="menu-price"><span>Sedang</span><strong>Rp 60.000</strong></div>
+                </article>
+                <article class="menu-card">
+                    <div class="menu-emoji" aria-hidden="true">🫑</div>
+                    <div class="menu-card-title"><h3>Vegetarian</h3><span class="menu-tag">Segar</span></div>
+                    <p>Paduan sayuran segar dengan saus spesial.</p>
+                    <div class="menu-price"><span>Sedang</span><strong>Rp 55.000</strong></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="order-section section-wrap" id="order" aria-labelledby="order-title">
+            <div class="section-heading">
+                <p class="eyebrow">Gampang dan praktis</p>
+                <h2 id="order-title">Pesan pizza favoritmu</h2>
+                <p>Isi detail pesanan, kami siapkan yang terbaik untukmu.</p>
+            </div>
+            <form action="https://formspree.io/f/mkjwjbqw" method="post">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Nama pemesan</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" autocomplete="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pizza">Ukuran pizza</label>
+                        <select id="pizza" name="pizza" required>
+                            <option value="">Pilih ukuran</option>
+                            <option value="small">Kecil</option>
+                            <option value="medium">Sedang</option>
+                            <option value="large">Besar</option>
+                        </select>
+                    </div>
+                    <fieldset class="form-group">
+                        <legend>Pilih topping</legend>
+                        <div class="option-group">
+                            <label class="option-item"><input type="checkbox" name="topping" value="keju"> Keju</label>
+                            <label class="option-item"><input type="checkbox" name="topping" value="jamur"> Jamur</label>
+                            <label class="option-item"><input type="checkbox" name="topping" value="pepperoni"> Pepperoni</label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="form-group">
+                        <legend>Pilih saus</legend>
+                        <div class="option-group">
+                            <label class="option-item"><input type="radio" name="saos" value="saos_tomato" required> Saus tomat</label>
+                            <label class="option-item"><input type="radio" name="saos" value="saos_barbeque" required> Barbeku</label>
+                            <label class="option-item"><input type="radio" name="saos" value="saos_mustard" required> Mustard</label>
+                            <label class="option-item"><input type="radio" name="saos" value="saos_hot_lava" required> Hot lava</label>
+                        </div>
+                    </fieldset>
+                    <fieldset class="form-group">
+                        <legend>Pilih jenis pizza</legend>
+                        <div class="option-group">
+                            <label class="option-item"><input type="radio" name="jenis" value="margherita" required> Margherita</label>
+                            <label class="option-item"><input type="radio" name="jenis" value="pepperoni" required> Pepperoni</label>
+                            <label class="option-item"><input type="radio" name="jenis" value="vegetarian" required> Vegetarian</label>
+                        </div>
+                    </fieldset>
+                    <div class="form-group form-group-wide">
+                        <label for="catatan">Catatan <span class="optional">(opsional)</span></label>
+                        <textarea id="catatan" name="catatan" rows="4" placeholder="Ada permintaan khusus?"></textarea>
+                    </div>
                 </div>
-            </div>
-
-            <div class="form-group">
-                <label for="jenis">Pilih Jenis Pizza:</label>
-                <div class="option-group">
-                    <label class="option-item"><input type="radio" id="margherita" name="jenis" value="margherita" required> Margherita</label>
-                    <label class="option-item"><input type="radio" id="pepperoni" name="jenis" value="pepperoni" required> Pepperoni</label>
-                    <label class="option-item"><input type="radio" id="vegetarian" name="jenis" value="vegetarian" required> Vegetarian</label>
+                <div class="form-actions">
+                    <button class="button button-primary" type="submit">Pesan sekarang <span aria-hidden="true">→</span></button>
+                    <button class="reset-button" type="reset">Reset formulir</button>
                 </div>
+            </form>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact" aria-labelledby="contact-title">
+            <div class="contact-copy">
+                <p class="eyebrow">Kami siap menyapa</p>
+                <h2 id="contact-title">Ada yang bisa kami bantu?</h2>
+                <p>Hubungi kami untuk pertanyaan, pesanan, atau sekadar bilang halo.</p>
             </div>
-
-            <div class="form-group">
-                <label for="catatan">Catatan:</label>
-                <textarea id="catatan" name="catatan" rows="4" placeholder="Masukkan catatan tambahan"></textarea>
+            <div class="contact-links">
+                <a href="https://wa.me/6282334142104?text=Halo%20Saya%20Mau%20Pesan%20Pizza"><span aria-hidden="true">☎</span><span>WhatsApp<strong>(+62) 823-3414-2104</strong></span></a>
+                <a href="mailto:info@pizzamantab.com"><span aria-hidden="true">✉</span><span>Email<strong>info@pizzamantab.com</strong></span></a>
+                <p><span aria-hidden="true">⌖</span><span>Lokasi<strong>Jl. Pizzashop No. 123, Jakarta</strong></span></p>
             </div>
+        </section>
+    </main>
 
-            <button type="submit">Pesan Sekarang</button>
-            <br><button type="reset">Reset</button>
-        </form>
-    </section>
-
-    <!--section contact-->
-    <section id="contact">
-        <h2>Kontak Kami</h2>
-        <div class="contact-card">
-            <p>📍 Jl. Pizzashop No. 123, Jakarta</p>
-            <p>📞 Telepon: <a target="_blank" href="https://wa.me/6282334142104?text=Halo%20Saya%20Mau%20Pesan%20Pizza">(+62) 82334142104</a></p>
-            <p>📧 Email: <a href="mailto:info@pizzamantab.com">info@pizzamantab.com</a></p>
-        </div>
-    </section>
-    </div>
-
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">P</span><span>pizza<span class="brand-accent">mantap</span></span></a>
+        <p>Hangat, lezat, dan selalu dibuat dengan sepenuh hati.</p>
+        <small>&copy; 2026 Pizza Mantap. Dibuat dengan sepenuh hati.</small>
+    </footer>
 </body>
-<footer>
-        <p><small>&copy; 2026 Pizzashop. All rights reserved.</small></p>
-</footer>
 </html>

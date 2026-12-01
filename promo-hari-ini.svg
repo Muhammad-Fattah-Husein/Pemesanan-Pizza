@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title description">
+  <title id="title">Promo pizza hari ini</title>
+  <desc id="description">Ilustrasi pizza pepperoni hangat dengan lencana diskon 20 persen.</desc>
+  <defs>
+    <radialGradient id="background" cx="48%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#fff5e8"/>
+      <stop offset="1" stop-color="#ffe4c5"/>
+    </radialGradient>
+    <linearGradient id="crust" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaa64e"/>
+      <stop offset="1" stop-color="#bd682a"/>
+    </linearGradient>
+    <radialGradient id="cheese" cx="42%" cy="35%" r="72%">
+      <stop offset="0" stop-color="#ffe89c"/>
+      <stop offset="1" stop-color="#f8c45b"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="13" stdDeviation="11" flood-color="#713e20" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect x="14" y="12" width="612" height="396" rx="38" fill="url(#background)"/>
+  <circle cx="306" cy="210" r="151" fill="#edc58e" opacity=".23"/>
+  <g filter="url(#shadow)" transform="rotate(-12 302 211)">
+    <circle cx="302" cy="211" r="132" fill="url(#crust)"/>
+    <circle cx="302" cy="211" r="114" fill="url(#cheese)"/>
+    <path d="M302 97v228m-114-114h228m-194-81 161 162m0-162L221 292" stroke="#f3a342" stroke-width="2" opacity=".45"/>
+    <g fill="#c6472f" stroke="#a83325" stroke-width="3">
+      <circle cx="250" cy="160" r="18"/><circle cx="323" cy="143" r="17"/>
+      <circle cx="365" cy="195" r="19"/><circle cx="286" cy="211" r="18"/>
+      <circle cx="218" cy="232" r="17"/><circle cx="336" cy="270" r="19"/>
+      <circle cx="267" cy="291" r="16"/><circle cx="386" cy="253" r="15"/>
+    </g>
+    <g fill="#ffe59a" opacity=".8">
+      <circle cx="245" cy="155" r="4"/><circle cx="318" cy="138" r="4"/>
+      <circle cx="360" cy="190" r="4"/><circle cx="281" cy="206" r="4"/>
+      <circle cx="213" cy="227" r="4"/><circle cx="331" cy="265" r="4"/>
+      <circle cx="262" cy="286" r="4"/><circle cx="381" cy="248" r="4"/>
+    </g>
+    <g fill="#63844d">
+      <path d="M280 177c-14-17-2-26 8-20 1 11-2 17-8 20Zm2-1c1-16 13-21 17-12-2 9-9 13-17 12Z"/>
+      <path d="M351 224c-14-17-2-26 8-20 1 11-2 17-8 20Zm2-1c1-16 13-21 17-12-2 9-9 13-17 12Z"/>
+      <path d="M237 273c-14-17-2-26 8-20 1 11-2 17-8 20Zm2-1c1-16 13-21 17-12-2 9-9 13-17 12Z"/>
+      <path d="M319 177c-14-17-2-26 8-20 1 11-2 17-8 20Zm2-1c1-16 13-21 17-12-2 9-9 13-17 12Z"/>
+    </g>
+  </g>
+  <g transform="translate(462 73)">
+    <path d="M66 0 81 13 102 9 111 29 130 39 126 60 136 77 121 93 120 115 99 122 86 140 66 132 46 140 33 122 12 115 11 93-4 77 6 60 2 39 21 29 30 9 51 13Z" fill="#e85d24"/>
+    <text x="66" y="63" text-anchor="middle" fill="#fff7ed" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2">DISKON</text>
+    <text x="66" y="101" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="37" font-weight="800">20%</text>
+  </g>
+  <path d="m477 310 7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2Zm86-212 5 10 11 2-8 7 2 12-10-6-10 6 2-12-8-7 11-2Z" fill="#fff" opacity=".85"/>
+  <circle cx="466" cy="365" r="7" fill="#66814e"/>
+  <circle cx="531" cy="331" r="5" fill="#e85d24" opacity=".7"/>
+</svg>
